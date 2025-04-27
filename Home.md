@@ -10,3 +10,6 @@ Projekt simulira dvoosno praćenje solarnih panela pomoću Arduino Mega 2560 sus
 - Detektiranje svjetlosti
 - Praćenje svjetlosti
 - Ušteda energije
+
+## Simulacija projekta
+Projekt je moguće simulirati na sljedećem linku: *insert link*
