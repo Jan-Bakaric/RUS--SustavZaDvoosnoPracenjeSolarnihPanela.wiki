@@ -12,5 +12,5 @@ Projekt simulira dvoosno praćenje solarnih panela pomoću Arduino Mega 2560 sus
 - Ušteda energije
 
 ## Simulacija projekta
-Projekt je moguće simulirati na sljedećem linku: *insert link*, a izgleda ovako:
- *slika projekta*
+Projekt je moguće simulirati na sljedećem linku: [*Sustav za dvoosno praćenje solarnih panela*](https://wokwi.com/projects/429448946340375553), a izgleda ovako:
+ ![Slilka spoja](./SlikaSpoja.png)
